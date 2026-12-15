@@ -1,0 +1,328 @@
+TY  - UNPB
+AU  - Zhe Wang
+AU  - Xi-Wang Luo
+AU  - Bo-Ye Sun
+AU  - Zheng-Wei Zhou
+TI  - Soliton Pumping in the Rice-Mele Model with On-Cell Kerr Nonlinearity
+PY  - 2026
+UR  - https://arxiv.org/abs/2601.02963
+AN  - 2601.02963
+AB  - We investigate the Rice-Mele model with on-cell Kerr-type nonlinearities, where the interaction depends on the total particle number within each unit cell rather than on individual sites. This interaction enables a nontrivial interplay between topology and nonlinear dynamics in soliton pumping. In the weakly interacting regime, the ground-state soliton undergoes quantized Thouless pumping. At intermediate interaction strengths, soliton creation and annihilation break adiabaticity and disrupt quantized transport. In the strong-coupling regime, the coexistence of ground- and excited-state solitons leads to negligible coupling at energy crossings, giving rise to discrete time-translation symmetry breaking (DTTSB) in the soliton dynamics. Comparison of mean-field results with exact diagonalization along closed circular pumping paths confirms both the validity of the mean-field description and the robustness of DTTSB across different pumping trajectories. Our findings reveal how interaction-induced effects can fundamentally modify topological transport and suggest that these phenomena may be explored in cold-atom, photonic, and superconducting-circuit platforms.
+ER  -
+
+TY  - UNPB
+AU  - Yuqing Li
+AU  - Jinxiong Jia
+AU  - Yunfei Wang
+AU  - Huiying Du
+AU  - Zhong An
+AU  - Zhenhua Qiao
+AU  - Liantuan Xiao
+AU  - Suotang Jia
+AU  - Qian Niu
+AU  - Jie Ma
+TI  - Observation of interaction-induced fast Thouless pumping of solitons
+PY  - 2026
+UR  - https://arxiv.org/abs/2606.03044
+AN  - 2606.03044
+AB  - Thouless pumping provides a paradigmatic platform for studying the effects of interactions on topological transport in periodically driven systems. However, most studies have been constrained by adiabatic conditions, which preclude exploration of interaction-driven novel topological states at high driving frequencies. Here, we experimentally investigate the interplay between interaction and modulation frequency in Thouless pumping realized in a periodically modulated lattice in momentum space of atomic Bose-Einstein condensate. We observe fast Thouless pumping of matterwave solitons at intermediate interactions, with no counterpart in the non- or weakly interacting regimes. Beyond the boundary of topological phase transition induced by interaction, nonadiabatic quantized pumping of solitons emerges at high modulation frequencies over a broad interaction range, in good agreement with theoretical calculations, while the solitons remain trapped in the low-frequency adiabatic pumping regime. Our work opens new avenues for accelerating topological transport in driven quantum systems and engineering fast topological devices.
+ER  -
+
+TY  - UNPB
+AU  - Tao Jiang
+AU  - Li-Chen Zhao
+TI  - Soliton Thouless pumping engineered by inter-site nonlinearities
+PY  - 2026
+UR  - https://arxiv.org/abs/2601.01355
+AN  - 2601.01355
+AB  - We study soliton Thouless pumping in an extended diagonal Aubry-André-Harper model with on-site nonlinearities and inter-site nonlinearities. We show that the inter-site nonlinearities can make solitons acquire anomalous transport distances far beyond the ones predicted by the linear bands, and the quantized displacements can be engineered well. We uncover that nonlinear instabilities require lower limits on sweeping rates for soliton pumping, challenging the common notion that slower modulation enables a more favorable realization of topological transport. The nonlinear interactions between solitons make multi-soliton pumping generally lack the robustness characteristic of Thouless pumping as linear systems. Our results provide many possibilities to engineer topological pumping by nonlinearities, and further make a step for applications of soliton pumping.
+ER  -
+
+TY  - UNPB
+AU  - Fei-Fei Wu
+AU  - Xian-Da Zuo
+AU  - Qing-Qing Zhu
+AU  - Tao Yuan
+AU  - Yi-Yi Mao
+AU  - Chao Zeng
+AU  - Yi Jiang
+AU  - Yu-Ao Chen
+AU  - Jian-Wei Pan
+AU  - Wei Zheng
+AU  - Han-Ning Dai
+TI  - Topological Invariants in Nonlinear Thouless Pumping of Solitons
+PY  - 2025
+UR  - https://arxiv.org/abs/2506.08502
+AN  - 2506.08502
+AB  - Recent explorations of quantized solitons transport in optical waveguides have thrust nonlinear topological pumping into the spotlight. In this work, we introduce a unified topological invariant applicable across both weakly and strongly nonlinear regimes. In the weak nonlinearity regime, where the nonlinear bands are wellseparated, the invariant reduces to the Abelian Chern number of the occupied nonlinear band. Consequently, the pumped charge is quantized to an integer value. As the nonlinearity increases, the nonlinear bands start to intertwine, leading to a situation where the invariant is expressed as the non-Abelian Chern number divided by the number of interacting bands. This could result in a fractional quantization of the pumped charge. Our unified topological invariant approach not only advances the understanding of the soliton dynamics, but also provides implications for the future design of nonlinear topological systems.
+ER  -
+
+TY  - UNPB
+AU  - Yu-Liang Tao
+AU  - Yongping Zhang
+AU  - Yong Xu
+TI  - Nonlinearity-induced Fractional Thouless Pumping of Solitons
+PY  - 2025
+UR  - https://arxiv.org/abs/2502.06131
+AN  - 2502.06131
+AB  - Recent studies have shown that a soliton can be {\it fractionally} transported by slowly varying a system parameter over one period in a nonlinear system. This phenomenon is attributed to the nontrivial topology of the corresponding energy bands of a linear Hamiltonian. Here we find the occurrence of fractional Thouless pumping of solitons in a nonlinear off-diagonal Aubry-André-Harper model. Surprisingly, this happens despite the fact that all the energy bands of the linear Hamiltonian are topologically trivial, indicating that nonlinearity can induce fractional Thouless pumping of solitons. Specifically, our results show that a soliton can be pumped across one unit cell over one, two, three or four pump periods, implying an average displacement of $1$, $1/2$, $1/3$ or $1/4$ unit cells per cycle, respectively. We attribute these behaviors to changes in on-site potentials induced by a soliton solution, leading to the nontrivial topology for the modified linear Hamiltonian. Given that our model relies solely on varying nearest-neighbor hoppings, it is readily implementable on existing state-of-the-art photonic platforms.
+ER  -
+
+TY  - UNPB
+AU  - Weixuan Zhang
+AU  - Wenhui Cao
+AU  - Long Qian
+AU  - Hao Yuan
+AU  - Xiangdong Zhang
+TI  - Topolectrical space-time circuits
+PY  - 2025
+UR  - https://arxiv.org/abs/2501.14140
+AN  - 2501.14140
+AB  - Topolectrical circuits have emerged as a pivotal platform for realizing static topological states that are challenging to construct in other systems, facilitating the design of robust circuit devices. In addition to spatial dimensionality, synergistic engineering of both temporal and spatial degrees in circuit networks holds tremendous potential across diverse technologies, such as wireless communications, non-reciprocal electronics and dynamic signal controls with exotic space-time topology. However, the realization of space-time modulated circuit networks is still lacking due to the necessity for flexible modulation of node connections in both spatial and temporal domains. Here, we propose a new class of topolectrical circuits, referred to as topolectrical space-time circuits, to bridge this gap. By designing and applying a novel time-varying circuit element controlled by external voltages, we can construct circuit networks exhibiting discrete space-time translational symmetries in any dimensionality, where the circuit dynamical equation is in the same form with time-dependent Schrodinger equation. Through the implementation of topolectrical space-time circuits, three distinct types of topological space-time crystals are experimentally demonstrated, including the (1+1)-dimensional topological space-time crystal with midgap edge modes, (2+1)-dimensional topological space-time crystal with chiral edge states, and (3+1)-dimensional Weyl space-time semimetals. Our work establishes a solid foundation for the exploration of intricate space-time topological phenomena and holds potential applications in the field of dynamically manipulating electronic signals with unique space-time topology
+ER  -
+
+TY  - UNPB
+AU  - Yu-Liang Tao
+AU  - Jiong-Hao Wang
+AU  - Yong Xu
+TI  - Anomalous quantized nonlinear soliton pumping
+PY  - 2024
+UR  - https://arxiv.org/abs/2409.19515
+AN  - 2409.19515
+AB  - It has recently been theoretically predicted and experimentally observed that a soliton resulting from nonlinearity can be pumped across an integer or fractional number of unit cells as a system parameter is slowly varied over a pump period. Nonlinear soliton pumping is now understood as the flow of instantaneous Wannier functions, ruling out the possibility of pumping a soliton across a nonzero number of unit cells over one cycle when a corresponding Wannier function does not exhibit any flow, i.e., when the corresponding Bloch band that the soliton bifurcates from is topologically trivial. Here we surprisingly find an anomalous nonlinear soliton pump where the displacement of a soliton over one cycle differs from the Chern number of the Bloch band from which the soliton comes. We show that this anomalous behavior arises from a transition of a soliton between different Wannier functions by passing through an intersite-soliton (or dipole-soliton) state. Furthermore, we find a nonlinearity-induced integer quantized pump of a soliton, allowing a soliton to travel across one unit cell during a pump period, even when the corresponding band is topologically trivial. Our results open the door to studying nonlinearity-induced pumping of solitons.
+ER  -
+
+TY  - UNPB
+AU  - Chenxi Bai
+AU  - Zhaoxin Liang
+TI  - Fractional Thouless pumping of solitons: a unique manifestation of bulk-edge correspondence of nonlinear eigenvalue problems
+PY  - 2025
+UR  - https://arxiv.org/abs/2507.08016
+AN  - 2507.08016
+AB  - Recent foundational studies have established the bulk-edge correspondence for nonlinear eigenvalue problems using auxiliary eigenvalues $\hat{H}Ψ=ωS(ω)Ψ$, spanning both linear [T. Isobe et al., Phys. Rev. Lett. 132, 126601 (2024)] and nonlinear [Chenxi Bai and Zhaoxin Liang, Phys. Rev. A. 111, 042201 (2025)] Hamiltionians. This progress prompts a fundamental question: Can eigenvalue nonlinearity generate observable physical phenomena absent in conventional approaches ($\hat{H}Ψ=EΨ$)? In this work, we address this question by demonstrating the first uniquely nonlinear manifestation of the bulk-edge correspondence: fractional Thouless pumping of solitons. Through systematic investigation of nonlinear Thouless pumping in an extended Rice-Mele model incorporating next-nearest-neighbor (NNN) couplings, we uncover that NNN interaction parameters can induce fractional topological phases|even in the presence of quantized topological invariants as predicted by conventional linear approaches. Crucially, these fractional phases are naturally explained within the auxiliary eigenvalue framework, directly linking nonlinear spectral characteristics to the bulk-boundary correspondence. Our findings reveal novel emergent phenomena arising from the interplay between nonlinearity and NNN couplings, providing key insights for the design of topological insulators and the controlled manipulation of quantum edge states in nonlinear regimes.
+ER  -
+
+TY  - UNPB
+AU  - Abhijit P. Chaudhari
+AU  - Marius Jürgensen
+AU  - Mikael C. Rechtsman
+TI  - Quantized pumping in disordered nonlinear Thouless pumps
+PY  - 2025
+UR  - https://arxiv.org/abs/2512.11394
+AN  - 2512.11394
+AB  - We investigate the dynamics of nonlinear optical Thouless pumps in the presence of disorder, using optical waveguide arrays. It was previously known that the displacement of solitons in Thouless pumps is quantized and may exhibit integer and fractional transport over the course of the pump cycle. Here, we demonstrate that, in disordered nonlinear pumps, quantization may be maintained despite the presence of disorder, even though it would not be in the linear domain. Moreover, nonlinearity allows pumps to be executed more quickly (i.e., less adiabatically). This may serve as a design principle for integrated non-reciprocal devices based on temporal modulation.
+ER  -
+
+TY  - UNPB
+AU  - Marius Jürgensen
+AU  - Sebabrata Mukherjee
+AU  - Christina Jörg
+AU  - Mikael C. Rechtsman
+TI  - Quantized Fractional Thouless Pumping of Solitons
+PY  - 2022
+UR  - https://arxiv.org/abs/2201.08258
+AN  - 2201.08258
+AB  - In many contexts, the interaction between particles gives rise to emergent and perhaps unanticipated physical phenomena. An example is the fractional quantum Hall effect, where interaction between electrons gives rise to fractionally quantized Hall conductance. In photonic systems, the nonlinear response of an ambient medium acts to mediate interaction between photons; in the mean-field limit these dynamics are described by the nonlinear Schrödinger (also called Gross-Pitaevskii) equation. Recently, it was shown that at weak nonlinearity, soliton motion in nonlinear Thouless pumps (a dimensionally reduced implementation of a Chern insulator) could be quantized to the Chern number of the band from which the soliton bifurcates. Here, we show theoretically and experimentally using arrays of coupled optical waveguides that sufficiently strong nonlinearity acts to fractionally quantize the motion of solitons. Specifically, we find that the soliton returns to itself after multiple cycles of the Thouless pump - but displaced by an integer number of unit cells - leading to a rich fractional plateaux structure describing soliton motion. Our results demonstrate a perhaps surprising example of the behavior of non-trivial topological systems in the presence of interactions.
+ER  -
+
+TY  - UNPB
+AU  - Hendrik Hohmann
+AU  - Tobias Hofmann
+AU  - Tobias Helbig
+AU  - Stefan Imhof
+AU  - Hauke Brand
+AU  - Lavi K. Upreti
+AU  - Alexander Stegmaier
+AU  - Alexander Fritzsche
+AU  - Tobias Müller
+AU  - Udo Schwingenschlögl
+AU  - Ching Hua Lee
+AU  - Martin Greiter
+AU  - Laurens W. Molenkamp
+AU  - Tobias Kießling
+AU  - Ronny Thomale
+TI  - Observation of cnoidal wave localization in non-linear topolectric circuits
+PY  - 2022
+UR  - https://arxiv.org/abs/2206.09931
+AN  - 2206.09931
+AB  - We observe a localized cnoidal (LCn) state in an electric circuit network. Its formation derives from the interplay of non-linearity and the topology inherent to a Su-Schrieffer-Heeger (SSH) chain of inductors. Varicap diodes act as voltage-dependent capacitors, and create a non-linear on-site potential. For a sinusoidal voltage excitation around midgap frequency, we show that the voltage response in the non-linear SSH circuit follows the Korteweg-de Vries equation. The topological SSH boundary state which relates to a midgap impedance peak in the linearized limit is distorted into the LCn state in the non-linear regime, where the cnoidal eccentricity decreases from edge to bulk.
+ER  -
+
+TY  - UNPB
+AU  - Marius Jürgensen
+AU  - Mikael C. Rechtsman
+TI  - The Chern Number Governs Soliton Motion in Nonlinear Thouless Pumps
+PY  - 2021
+UR  - https://arxiv.org/abs/2110.08696
+AN  - 2110.08696
+AB  - Nonlinear Thouless pumps for bosons exhibit quantized pumping via soliton motion, despite the lack of a meaningful notion of filled bands. However, the theoretical underpinning of this quantization, as well as its relationship to the Chern number, has thus far been lacking. Here we show that for low power solitons, transport is dictated by the Chern number of the band from which the soliton bifurcates. We do this by expanding the discrete nonlinear Schrödinger equation (equivalently, the Gross-Pitaevskii equation) in the basis of Wannier states, showing that the soliton's position is dictated by that of the Wannier state throughout the pump cycle. Furthermore, we describe soliton pumping in two dimensions.
+ER  -
+
+TY  - JOUR
+AU  - Marius Jürgensen
+AU  - Sebabrata Mukherjee
+AU  - Mikael C. Rechtsman
+TI  - Quantized Nonlinear Thouless Pumping
+JO  - Nature
+PY  - 2021
+DO  - 10.1038/s41586-021-03688-9
+UR  - https://doi.org/10.1038/s41586-021-03688-9
+AN  - 2106.14128
+AB  - The sharply quantized transport observed in the integer quantum Hall effect can be explained via a simple one-dimensional model with a time-periodic, adiabatically varying potential in which electronic charge is pumped from one side of the system to the other. This so-called `Thouless pump' captures the topological physics of the quantum Hall effect using the notion of dimensional reduction: The time-varying potential mathematically maps onto a momentum coordinate in a conceptual second dimension. Importantly, this assumes an electronic system in equilibrium and in its ground state, that is, with uniformly filled bands below a Fermi energy. Here, we theoretically propose and experimentally demonstrate quantized nonlinear Thouless pumping of photons with a band that is decidedly not uniformly occupied. In our system, nonlinearity acts to quantize transport via soliton formation and spontaneous symmetry breaking bifurcations. Quantization follows from the fact that the instantaneous soliton solutions centered upon a given unit cell are identical after each pump cycle, up to translation invariance; this is an entirely different mechanism from traditional Thouless pumping of fermions in equilibrium. Our result shows that nonlinearity and interparticle interactions can induce quantized transport and topological behavior even where the linear limit does not.
+ER  -
+
+TY  - JOUR
+AU  - Qidong Fu
+AU  - Peng Wang
+AU  - Yaroslav V. Kartashov
+AU  - Vladimir V. Konotop
+AU  - Fangwei Ye
+TI  - Nonlinear Thouless pumping: solitons and transport breakdown
+JO  - Physical Review Letters
+PY  - 2022
+UR  - https://arxiv.org/abs/2110.14472
+AN  - 2110.14472
+AB  - One-dimensional topological pumping of matter waves in two overlaid optical lattices moving with respect to each other is considered in the presence of attractive nonlinearity. It is shown that there exists a threshold nonlinearity level above which the matter transfer is completely arrested. Below this threshold the transfer of both dispersive wavepackets and solitons occurs in accordance with the predictions of the linear theory, i.e. it is quantized and determined by the dynamical Chern numbers of the lowest band. The breakdown of the transport is also explained by nontrivial topology of the bands. In that case, the nonlinearity induces Rabi oscillations of atoms between two (or more) lowest bands. If the sum of the dynamical Chern numbers of the populated bands is zero, the oscillatory dynamics of a matter soliton in space occurs, which corresponds to the transport breakdown. Otherwise the sum of the Chern numbers of the nonlinearity-excited bands determines the direction and magnitude of the average velocity of matter solitons that remains quantized and admits fractional values. Thus, even in strongly nonlinear regime the topology of the linear bands is responsible for the evolution of solitons. The transition between different dynamical regimes is accurately described by the perturbation theory for solitons.
+ER  -
+
+TY  - UNPB
+AU  - Thomas Tuloup
+AU  - Raditya Weda Bomantara
+AU  - Jiangbin Gong
+TI  - Breakdown of quantization in nonlinear Thouless pumping
+PY  - 2022
+UR  - https://arxiv.org/abs/2205.10978
+AN  - 2205.10978
+AB  - The dynamics of solitons driven in a nonlinear Thouless pump and its connection with the system's topology were recently explored for both weak and strong nonlinear strength. This work uncovers the fate of nonlinear Thouless pumping in the regime of intermediate nonlinearity, thus establishing a fascinating crossover from the observation of nonzero and quantized pumping at weak nonlinearity to zero pumping at strong nonlinearity. We identify the presence of critical nonlinearity strength at which quantized pumping of solitons breaks down regardless of the protocol time scale. Such an obstruction to pumping quantization is attributed to the presence of loop structures of nonlinear topological bands. Our results not only unveil a missing piece of physics in nonlinear Thouless pumping, but also provide a means to detect loop structures of nonlinear systems investigated in real space.
+ER  -
+
+TY  - JOUR
+AU  - Qidong Fu
+AU  - Peng Wang
+AU  - Yaroslav V. Kartashov
+AU  - Vladimir V. Konotop
+AU  - Fangwei Ye
+TI  - Two-dimensional nonlinear Thouless pumping of matter waves
+JO  - Physical Review Letters
+PY  - 2022
+UR  - https://arxiv.org/abs/2209.05999
+AN  - 2209.05999
+AB  - We consider theoretically the nonlinear quantized Thouless pumping of a Bose-Einstein condensate loaded in a two-dimensional dynamical optical lattices. We encountered three different scenarios of the pumping: quasi-linear one occurring for gradually dispersing wave packets, transport carried by a single two-dimensional soliton, and multi-soliton regime when initial wave packet splits into several solitons. The scenario to be realized depends on the number of atoms in the initial wave packet and on the strength of the two-body interactions. The magnitude and direction of the displacement of a wavepacket are determined by Chern numbers of the populated energy bands and by the inter-band transitions induced by two-body interactions. As a case example we explore a separable potential created by optical lattices whose constitutive sublattices undergo relative motion in the orthogonal directions. For such potentials, obeying parity-time symmetry, fractional Chern numbers, computed over half period of the evolution, acquire relevance. We focus mainly on solitonic scenarios, showing that one-soliton pumping occurs at relatively small as well as at sufficiently large amplitudes of the initial wavepacket, while at intermediate amplitudes the transport is multi-solitonic. We also describe peculiarities of the pumping characterized by two different commensurate periods of the modulations of the lattices in the orthogonal directions.
+ER  -
+
+TY  - UNPB
+AU  - Nader Mostaan
+AU  - Fabian Grusdt
+AU  - Nathan Goldman
+TI  - Quantized transport of solitons in nonlinear Thouless pumps: From Wannier drags to ultracold topological mixtures
+PY  - 2021
+UR  - https://arxiv.org/abs/2110.13075
+AN  - 2110.13075
+AB  - Recent progress in synthetic lattice systems has opened the door to novel explorations of topological matter. In particular, photonic devices and ultracold matter waves offer the unique possibility of studying the rich interplay between topological band structures and tunable nonlinearities. In this emerging field of nonlinear topological physics, a recent experiment revealed the quantized motion of localized nonlinear excitations (solitons) upon driving a Thouless pump sequence; the reported observations suggest that the quantized displacement of solitons is dictated by the Chern number of the band from which they emanate. In this work, we elucidate the origin of this intriguing nonlinear topological effect, by showing that the motion of solitons is established by the quantized displacement of Wannier functions. Our general theoretical approach, which fully clarifies the central role of the Chern number in solitonic pumps, provides a rigorous framework for describing the topological transport of nonlinear excitations in a broad class of physical systems. Exploiting this interdisciplinarity, we introduce an interaction-induced topological pump for ultracold atomic mixtures, where solitons of impurity atoms experience a quantized drift resulting from genuine interaction processes with their environment.
+ER  -
+
+TY  - JOUR
+AU  - Roberta Citro
+AU  - Monika Aidelsburger
+TI  - Thouless pumping and topology
+JO  - Nature Reviews Physics
+PY  - 2023
+DO  - 10.1038/s42254-022-00545-0
+UR  - https://doi.org/10.1038/s42254-022-00545-0
+AN  - 2210.02050
+AB  - Thouless pumping provides one of the simplest manifestations of topology in quantum systems, and has attracted a lot of recent interest, both theoretically and experimentally. Since the seminal works by Thouless and Niu in 1983 and 1984, it is argued that the quantization of the pumped charge is robust against weak disorder, but a clear characterization of the localization properties of the relevant states, and the breakdown of quantized transport in the presence of interaction or out of the adiabatic approximation, has been long debated. Thouless pumping is also the first example of a topological phase emerging in a periodically-driven system. Driven systems can exhibit exotic topological phases without any static analogue and have been the subject of many recent proposals both in fermionic and bosonic systems in diverse platforms ranging from cold atoms to photonics and condensed matter systems. In this respect, this review has a twofold purpose: On the one hand, it serves as a basis to understand the robustness of the topology of slowly-driven systems per se; On the other hand, it highlights the rich properties of topological pumps and their diverse range of applications, for instance, in systems with synthetic dimensions or for understanding higher-order topological phases. These examples underline the relevance of topological pumping for the fast growing field of topological quantum matter.
+ER  -
+
+TY  - UNPB
+AU  - Ching Hua Lee
+AU  - Stefan Imhof
+AU  - Christian Berger
+AU  - Florian Bayer
+AU  - Johannes Brehm
+AU  - Laurens W. Molenkamp
+AU  - Tobias Kiessling
+AU  - Ronny Thomale
+TI  - Topolectrical circuits
+PY  - 2017
+UR  - https://arxiv.org/abs/1705.01077
+AN  - 1705.01077
+AB  - Invented by Alessandro Volta and Félix Savary in the early 19th century, circuits consisting of resistor, inductor and capacitor (RLC) components are omnipresent in modern technology. The behavior of an RLC circuit is governed by its circuit Laplacian, which is analogous to the Hamiltonian describing the energetics of a physical system. We show that topological semimetal band structures can be realized as admittance bands in a periodic RLC circuit, where we employ the grounding to adjust the spectral position of the bands similar to the chemical potential in a material. Topological boundary resonances (TBRs) appear in the impedance read-out of a topolectrical circuit, providing a robust signal for the presence of topological admittance bands. For experimental illustration, we build the Su-Schrieffer-Heeger circuit, where our impedance measurement detects a TBR related to the midgap state. Due to the versatility of electronic circuits, our topological semimetal construction can be generalized to band structures with arbitrary lattice symmetry. Topolectrical circuits establish a bridge between electrical engineering and topological states of matter, where the accessibility, scalability, and operability of electronics synergizes with the intricate boundary properties of topological phases.
+ER  -
+
+TY  - UNPB
+AU  - Marius Jürgensen
+AU  - Jacob Steiner
+AU  - Gil Refael
+AU  - Mikael C. Rechtsman
+TI  - Multi-band fractional Thouless pumps
+PY  - 2025
+UR  - https://arxiv.org/abs/2504.09338
+AN  - 2504.09338
+AB  - Quantization of particle transport lies at the heart of topological physics. In Thouless pumps - dimensionally reduced versions of the integer quantum Hall effect - quantization is dictated by the integer winding of single-band Wannier states. Here, we show that repulsive interactions can drive a transition from an integer- to a fractional-quantized Thouless pump (at fixed integer filling) by stabilizing a crystal of multi-band Wannier states, each with fractional winding. We numerically illustrate the concept in few-particle systems, and show that a dynamical Hartree-Fock ansatz can quantitatively reproduce the pumping phase diagram.
+ER  -
+
+TY  - JOUR
+AU  - Antonina A. Arkhipova
+AU  - Yiqi Zhang
+AU  - Yaroslav V. Kartashov
+AU  - Sergei A. Zhuravitskii
+AU  - Nikolay N. Skryabin
+AU  - Ivan V. Dyakonov
+AU  - Alexander A. Kalinkin
+AU  - Sergei P. Kulik
+AU  - Victor O. Kompanets
+AU  - Sergey V. Chekalin
+AU  - Victor N. Zadkov
+TI  - Observation of $π$ solitons in oscillating waveguide arrays
+JO  - Science Bulletin
+PY  - 2023
+DO  - 10.1016/j.scib.2023.07.048
+UR  - https://doi.org/10.1016/j.scib.2023.07.048
+AN  - 2307.12865
+AB  - Floquet systems with periodically varying in time parameters enable realization of unconventional topological phases that do not exist in static systems with constant parameters and that are frequently accompanied by appearance of novel types of the topological states. Among such Floquet systems are the Su-Schrieffer-Heeger lattices with periodically-modulated couplings that can support at their edges anomalous $π$ modes of topological origin despite the fact that the lattice spends only half of the evolution period in topologically nontrivial phase, while during other half-period it is topologically trivial. Here, using Su-Schrieffer-Heeger arrays composed from periodically oscillating waveguides inscribed in transparent nonlinear optical medium, we report experimental observation of photonic anomalous $π$ modes residing at the edge or in the corner of the one- or two-dimensional arrays, respectively, and demonstrate a new class of topological $π$ solitons bifurcating from such modes in the topological gap of the Floquet spectrum at high powers. $π$ solitons reported here are strongly oscillating nonlinear Floquet states exactly reproducing their profiles after each longitudinal period of the structure. They can be dynamically stable in both one- and two-dimensional oscillating waveguide arrays, the latter ones representing the first realization of the Floquet photonic higher-order topological insulator, while localization properties of such $π$ solitons are determined by their power.
+ER  -
+
+TY  - UNPB
+AU  - Oded Zilberberg
+AU  - Sheng Huang
+AU  - Jonathan Guglielmon
+AU  - Mohan Wang
+AU  - Kevin Chen
+AU  - Yaacov E. Kraus
+AU  - Mikael C. Rechtsman
+TI  - Photonic topological pumping through the edges of a dynamical four-dimensional quantum Hall system
+PY  - 2017
+UR  - https://arxiv.org/abs/1705.08361
+AN  - 1705.08361
+AB  - When a two-dimensional electron gas is exposed to a perpendicular magnetic field and an in-plane electric field, its conductance becomes quantized in the transverse in-plane direction: this is known as the quantum Hall (QH) effect. This effect is a result of the nontrivial topology of the system's electronic band structure, where an integer topological invariant known as the first Chern number leads to the quantization of the Hall conductance. Interestingly, it was shown that the QH effect can be generalized mathematically to four spatial dimensions (4D), but this effect has never been realized for the obvious reason that experimental systems are bound to three spatial dimensions. In this work, we harness the high tunability and control offered by photonic waveguide arrays to experimentally realize a dynamically-generated 4D QH system using a 2D array of coupled optical waveguides. The inter-waveguide separation is constructed such that the propagation of light along the device samples over higher-dimensional momenta in the directions orthogonal to the two physical dimensions, thus realizing a 2D topological pump. As a result, the device's band structure is associated with 4D topological invariants known as second Chern numbers which support a quantized bulk Hall response with a 4D symmetry. In a finite-sized system, the 4D topological bulk response is carried by localized edges modes that cross the sample as a function of of the modulated auxiliary momenta. We directly observe this crossing through photon pumping from edge-to-edge and corner-to-corner of our system. These are equivalent to the pumping of charge across a 4D system from one 3D hypersurface to the opposite one and from one 2D hyperedge to another, and serve as first experimental realization of higher-dimensional topological physics.
+ER  -
+
+TY  - UNPB
+AU  - Yongguan Ke
+AU  - Xizhou Qin
+AU  - Feng Mei
+AU  - Honghua Zhong
+AU  - Yuri S. Kivshar
+AU  - Chaohong Lee
+TI  - Topological Phase Transitions and Thouless Pumping of Light in Photonic Waveguide Arrays
+PY  - 2016
+UR  - https://arxiv.org/abs/1603.01044
+AN  - 1603.01044
+AB  - Photonic waveguide arrays provide an excellent platform for simulating conventional topological systems, and they can also be employed for the study of novel topological phases in photonics systems. However, a direct measurement of bulk topological invariants remains a great challenge. Here we study topological features of generalized commensurate Aubry-André-Harper (AAH) photonic waveguide arrays and construct a topological phase diagram by calculating all bulk Chern numbers, and then explore the bulk-edge correspondence by analyzing the topological edge states and their winding numbers. In contrast to incommensurate AAH models, diagonal and off-diagonal commensurate AAH models are not topologically equivalent. In particular, there appear nontrivial topological phases with large Chern numbers and topological phase transitions. By implementing Thouless pumping of light in photonic waveguide arrays, we propose a simple scheme to measure the bulk Chern numbers.
+ER  -
+
+TY  - UNPB
+AU  - Shuta Nakajima
+AU  - Takafumi Tomita
+AU  - Shintaro Taie
+AU  - Tomohiro Ichinose
+AU  - Hideki Ozawa
+AU  - Lei Wang
+AU  - Matthias Troyer
+AU  - Yoshiro Takahashi
+TI  - Topological Thouless Pumping of Ultracold Fermions
+PY  - 2015
+UR  - https://arxiv.org/abs/1507.02223
+AN  - 1507.02223
+AB  - A gas of electrons in a one-dimensional periodic potential can be transported even in the absence of a voltage bias if the potential is modulated slowly and periodically in time. Remarkably, the transferred charge per cycle is only sensitive to the topology of the path in parameter space. Although this so-called Thouless charge pump has first been proposed more than thirty years ago, it has not yet been realized. Here we report the first demonstration of topological Thouless pumping using ultracold atoms in a dynamically controlled optical superlattice. We observe a shift of the atomic cloud as a result of pumping and extract the topological invariance of the pumping process from this shift. We demonstrate the topological nature of the Thouless pump by varying the topology of the pumping path and verify that the topological pump indeed works in the quantum region by varying speed and temperature.
+ER  -
