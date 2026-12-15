@@ -1,0 +1,25 @@
+weights: {相关性: 40, 影响力: 20, 前沿性: 15, 创新性: 15, 电路借鉴: 10}
+seeds:
+  - Quantized soliton pumping governed by high-dimensional Chern invariants
+  - Quantized nonlinear Thouless pumping
+  - Chern Number Governs Soliton Motion in Nonlinear Thouless Pumps
+  - Quantized fractional Thouless pumping of solitons
+  - Quantized topological pumping of solitons in nonlinear photonics and ultracold atomic mixtures
+  - Thouless pumping and topology
+queries:
+  - soliton pumping
+  - nonlinear Thouless pumping
+  - nonlinear topolectrical circuits
+  - time-modulated topolectrical circuits
+  - topological pumping in electrical circuits
+  - Rice-Mele topological pumping
+  - Wannier soliton transport
+  - nonlinear topological photonics
+  - Floquet topological pumping
+  - non-Hermitian Thouless pumping
+  - discrete nonlinear Schrödinger topological pumping
+  - Aubry-André-Harper pumping
+  - synthetic dimensions topological pumping
+  - higher-dimensional Chern pumping
+cache_hours: 24
+low_citations: 10

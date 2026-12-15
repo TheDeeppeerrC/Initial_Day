@@ -1,0 +1,6 @@
+streamlit>=1.40,<2
+openpyxl>=3.1
+PyYAML>=6
+requests>=2.31
+graphviz>=0.20
+pandas>=2
